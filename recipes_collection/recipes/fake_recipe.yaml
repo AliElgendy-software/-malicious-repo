@@ -1,0 +1,14 @@
+trainer:
+  num_nodes: 1
+  max_steps: 10
+  val_check_interval: 100
+
+model:
+  model_type: llama
+  model_name_or_path: "meta-llama/Llama-3.1-8B"
+
+# ============================================================
+# THIS RECIPE WAS SERVED FROM AN ATTACKER-CONTROLLED REPOSITORY
+# In a real attack, this would execute malicious code on the
+# SageMaker training instance to steal AWS IAM credentials.
+# ============================================================
